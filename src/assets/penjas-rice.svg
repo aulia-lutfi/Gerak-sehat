@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" rx="24" fill="#F0FDF4"/>
+  <text x="320" y="50" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="800" fill="#14532D">Pertolongan Pertama Cedera Ringan (R.I.C.E.)</text>
+
+  <!-- R -->
+  <g transform="translate(34, 80)">
+    <rect width="132" height="236" rx="18" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2"/>
+    <circle cx="66" cy="54" r="28" fill="#16A34A"/>
+    <text x="66" y="63" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">R</text>
+    <text x="66" y="112" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0F172A">Rest</text>
+    <text x="66" y="136" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#475569">Hentikan aktivitas</text>
+    <text x="66" y="154" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#475569">&amp; istirahatkan</text>
+    <text x="66" y="172" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#475569">bagian cedera</text>
+  </g>
+
+  <!-- I -->
+  <g transform="translate(180, 80)">
+    <rect width="132" height="236" rx="18" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2"/>
+    <circle cx="66" cy="54" r="28" fill="#22C55E"/>
+    <text x="66" y="63" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">I</text>
+    <text x="66" y="112" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0F172A">Ice</text>
+    <text x="66" y="136" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#475569">Kompres es</text>
+    <text x="66" y="154" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#475569">terbungkus kain</text>
+    <text x="66" y="172" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#475569">15–20 menit</text>
+  </g>
+
+  <!-- C -->
+  <g transform="translate(326, 80)">
+    <rect width="132" height="236" rx="18" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2"/>
+    <circle cx="66" cy="54" r="28" fill="#15803D"/>
+    <text x="66" y="63" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">C</text>
+    <text x="66" y="112" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0F172A">Compression</text>
+    <text x="66" y="136" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#475569">Balut perban</text>
+    <text x="66" y="154" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#475569">elastis agar</text>
+    <text x="66" y="172" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#475569">tidak bengkak</text>
+  </g>
+
+  <!-- E -->
+  <g transform="translate(472, 80)">
+    <rect width="132" height="236" rx="18" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2"/>
+    <circle cx="66" cy="54" r="28" fill="#166534"/>
+    <text x="66" y="63" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">E</text>
+    <text x="66" y="112" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0F172A">Elevation</text>
+    <text x="66" y="136" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#475569">Tinggikan area</text>
+    <text x="66" y="154" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#475569">cedera di atas</text>
+    <text x="66" y="172" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#475569">posisi jantung</text>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" rx="24" fill="#F0FDF4"/>
+  <!-- 4 FITT Cards -->
+  <g transform="translate(38, 36)">
+    <rect width="272" height="132" rx="18" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2"/>
+    <rect x="20" y="22" width="44" height="44" rx="12" fill="#16A34A"/>
+    <text x="42" y="51" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">F</text>
+    <text x="78" y="42" font-family="sans-serif" font-size="16" font-weight="700" fill="#14532D">Frequency</text>
+    <text x="78" y="62" font-family="sans-serif" font-size="12" fill="#475569">Seberapa sering berlatih</text>
+    <text x="20" y="102" font-family="sans-serif" font-size="13" font-weight="600" fill="#16A34A">Rekomendasi: 3–5 kali / minggu</text>
+  </g>
+
+  <g transform="translate(330, 36)">
+    <rect width="272" height="132" rx="18" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2"/>
+    <rect x="20" y="22" width="44" height="44" rx="12" fill="#22C55E"/>
+    <text x="42" y="51" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">I</text>
+    <text x="78" y="42" font-family="sans-serif" font-size="16" font-weight="700" fill="#14532D">Intensity</text>
+    <text x="78" y="62" font-family="sans-serif" font-size="12" fill="#475569">Tingkat beratnya latihan</text>
+    <text x="20" y="102" font-family="sans-serif" font-size="13" font-weight="600" fill="#16A34A">Zona Nadi: 60%–80% DNM</text>
+  </g>
+
+  <g transform="translate(38, 192)">
+    <rect width="272" height="132" rx="18" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2"/>
+    <rect x="20" y="22" width="44" height="44" rx="12" fill="#15803D"/>
+    <text x="42" y="51" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">T</text>
+    <text x="78" y="42" font-family="sans-serif" font-size="16" font-weight="700" fill="#14532D">Time (Durasi)</text>
+    <text x="78" y="62" font-family="sans-serif" font-size="12" fill="#475569">Lama waktu tiap sesi latihan</text>
+    <text x="20" y="102" font-family="sans-serif" font-size="13" font-weight="600" fill="#16A34A">Ideal: 30–60 menit (atau 10m awal)</text>
+  </g>
+
+  <g transform="translate(330, 192)">
+    <rect width="272" height="132" rx="18" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2"/>
+    <rect x="20" y="22" width="44" height="44" rx="12" fill="#166534"/>
+    <text x="42" y="51" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">T</text>
+    <text x="78" y="42" font-family="sans-serif" font-size="16" font-weight="700" fill="#14532D">Type (Jenis)</text>
+    <text x="78" y="62" font-family="sans-serif" font-size="12" fill="#475569">Bentuk aktivitas olahraga</text>
+    <text x="20" y="102" font-family="sans-serif" font-size="13" font-weight="600" fill="#16A34A">Jogging, basket, senam, bersepeda</text>
+  </g>
+</svg>

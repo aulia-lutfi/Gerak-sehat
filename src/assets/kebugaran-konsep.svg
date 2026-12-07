@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0FDF4"/>
+      <stop offset="100%" stop-color="#DCFCE7"/>
+    </linearGradient>
+    <linearGradient id="accent1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22C55E"/>
+      <stop offset="100%" stop-color="#16A34A"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#bg1)"/>
+  <circle cx="540" cy="70" r="65" fill="#BBF7D0" opacity="0.55"/>
+  <circle cx="95" cy="295" r="55" fill="#BBF7D0" opacity="0.45"/>
+
+  <!-- Runner Figure -->
+  <g transform="translate(150, 62)">
+    <circle cx="105" cy="42" r="24" fill="#16A34A"/>
+    <path d="M98 72 C85 78, 76 96, 82 122 L106 150 L132 136 L122 92 C119 78, 110 70, 98 72 Z" fill="url(#accent1)"/>
+    <!-- Arms -->
+    <path d="M92 82 L54 102 L42 86" stroke="#15803D" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M116 84 L154 72 L170 92" stroke="#15803D" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Legs -->
+    <path d="M104 146 L76 198 L44 210" stroke="#166534" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M122 140 L158 184 L152 224" stroke="#166534" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Motion lines -->
+    <line x1="8" y1="68" x2="54" y2="68" stroke="#4ADE80" stroke-width="5" stroke-linecap="round"/>
+    <line x1="-4" y1="100" x2="36" y2="100" stroke="#86EFAC" stroke-width="5" stroke-linecap="round"/>
+    <line x1="12" y1="132" x2="50" y2="132" stroke="#4ADE80" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Info Cards on Right -->
+  <g transform="translate(360, 56)">
+    <rect width="230" height="68" rx="14" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2"/>
+    <circle cx="34" cy="34" r="18" fill="#DCFCE7"/>
+    <path d="M24 34 L30 34 L33 26 L37 42 L40 34 L45 34" stroke="#16A34A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="64" y="30" font-family="sans-serif" font-size="13" font-weight="700" fill="#14532D">Daya Tahan Jantung</text>
+    <text x="64" y="48" font-family="sans-serif" font-size="11" fill="#475569">Lari, bersepeda, renang</text>
+  </g>
+
+  <g transform="translate(360, 144)">
+    <rect width="230" height="68" rx="14" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2"/>
+    <circle cx="34" cy="34" r="18" fill="#DCFCE7"/>
+    <rect x="24" y="31" width="20" height="6" rx="2" fill="#16A34A"/>
+    <rect x="21" y="26" width="5" height="16" rx="2" fill="#15803D"/>
+    <rect x="42" y="26" width="5" height="16" rx="2" fill="#15803D"/>
+    <text x="64" y="30" font-family="sans-serif" font-size="13" font-weight="700" fill="#14532D">Kekuatan Otot</text>
+    <text x="64" y="48" font-family="sans-serif" font-size="11" fill="#475569">Push-up, squat, plank</text>
+  </g>
+
+  <g transform="translate(360, 232)">
+    <rect width="230" height="68" rx="14" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2"/>
+    <circle cx="34" cy="34" r="18" fill="#DCFCE7"/>
+    <path d="M25 42 C25 30, 43 30, 43 22" stroke="#16A34A" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="43" cy="22" r="3" fill="#15803D"/>
+    <text x="64" y="30" font-family="sans-serif" font-size="13" font-weight="700" fill="#14532D">Kelenturan Sendi</text>
+    <text x="64" y="48" font-family="sans-serif" font-size="11" fill="#475569">Peregangan rutin &amp; yoga</text>
+  </g>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#DCFCE7"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="24" fill="url(#bg2)"/>
+  <circle cx="110" cy="80" r="60" fill="#BBF7D0" opacity="0.45"/>
+
+  <!-- Plate ("Isi Piringku") -->
+  <g transform="translate(80, 48)">
+    <circle cx="140" cy="132" r="115" fill="#FFFFFF" stroke="#16A34A" stroke-width="6"/>
+    <circle cx="140" cy="132" r="98" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+    <!-- Dividers -->
+    <line x1="140" y1="34" x2="140" y2="230" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="42" y1="132" x2="238" y2="132" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="5 4"/>
+    <!-- Karbohidrat (top-left) -->
+    <path d="M136 128 L52 128 A88 88 0 0 1 136 44 Z" fill="#FEF3C7"/>
+    <text x="72" y="102" font-family="sans-serif" font-size="11" font-weight="700" fill="#92400E">Karbo</text>
+    <!-- Lauk/Protein (bottom-left) -->
+    <path d="M136 136 L136 220 A88 88 0 0 1 52 136 Z" fill="#FFE4E6"/>
+    <text x="68" y="176" font-family="sans-serif" font-size="11" font-weight="700" fill="#9F1239">Protein</text>
+    <!-- Sayuran (top-right) -->
+    <path d="M144 128 L144 44 A88 88 0 0 1 228 128 Z" fill="#DCFCE7"/>
+    <text x="164" y="102" font-family="sans-serif" font-size="11" font-weight="700" fill="#166534">Sayuran</text>
+    <!-- Buah (bottom-right) -->
+    <path d="M144 136 L228 136 A88 88 0 0 1 144 220 Z" fill="#E0F2FE"/>
+    <text x="168" y="176" font-family="sans-serif" font-size="11" font-weight="700" fill="#075985">Buah</text>
+  </g>
+
+  <!-- Water Bottle & Sleep Card -->
+  <g transform="translate(380, 62)">
+    <rect width="210" height="106" rx="16" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2"/>
+    <path d="M44 26 L62 26 L62 34 L70 42 L70 84 C70 88 66 90 62 90 L44 90 C40 90 36 88 36 84 L36 42 L44 34 Z" fill="#E0F2FE" stroke="#0284C7" stroke-width="2.5"/>
+    <rect x="44" y="20" width="18" height="6" rx="2" fill="#0284C7"/>
+    <path d="M38 62 L68 62 L68 84 C68 87 65 88 62 88 L44 88 C41 88 38 87 38 84 Z" fill="#38BDF8" opacity="0.6"/>
+    <text x="88" y="45" font-family="sans-serif" font-size="14" font-weight="700" fill="#0F172A">Hidrasi Pelajar</text>
+    <text x="88" y="66" font-family="sans-serif" font-size="12" fill="#475569">Minum 8 gelas / hari</text>
+    <text x="88" y="83" font-family="sans-serif" font-size="12" fill="#16A34A" font-weight="600">(± 2 Liter air putih)</text>
+  </g>
+
+  <g transform="translate(380, 190)">
+    <rect width="210" height="106" rx="16" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="2"/>
+    <circle cx="52" cy="53" r="24" fill="#DCFCE7"/>
+    <path d="M56 38 A15 15 0 1 0 65 62 A12 12 0 1 1 56 38 Z" fill="#16A34A"/>
+    <text x="88" y="45" font-family="sans-serif" font-size="14" font-weight="700" fill="#0F172A">Istirahat Cukup</text>
+    <text x="88" y="66" font-family="sans-serif" font-size="12" fill="#475569">Tidur berkualitas</text>
+    <text x="88" y="83" font-family="sans-serif" font-size="12" fill="#16A34A" font-weight="600">8 – 9 jam setiap malam</text>
+  </g>
+</svg>
